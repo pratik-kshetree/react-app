@@ -1,0 +1,197 @@
+*{
+    margin:0px;
+    padding:0px;
+    color:#000000;
+    font-family: arial;
+}
+body{
+    border-left: 2px solid grey;
+}
+.intro{
+height:200px;
+/* background-color: aqua; */
+display:flex;
+align-items: center;
+margin-left: 70px;
+}
+/* 1st part */
+.photo{
+height:150px;
+width:280px;
+/* background-color: black; */
+margin-left: 25px;
+margin-top: 25px;
+}
+.dp{
+    height:150px;
+    width:150px;
+    border-radius: 75px;
+    margin-left: 60px;
+    background-image: url('doraemon.jpg');
+    background-size: cover;
+    
+}
+/* 2nd part */
+.name{
+    width:400px;
+    height:40px;
+    position:relative;
+    left:8px;
+    bottom:40px;
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.edit{
+    width: 115px;
+    height:30px;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #efefef;
+     display:flex;
+    align-items: center;
+    justify-content: center; 
+    text-decoration: none;
+}
+.name span{
+    font-size: 18px;
+    
+}
+.name i{
+    font-size: 20px;
+}
+.name button{
+    border: none;
+    background-color: white;
+}
+/* 3rd part */
+
+.numbers{
+    width:400px;
+    height:35px;
+    display:flex;
+    justify-content: space-evenly;
+    position:relative;
+    right:18px;
+    bottom:20px;
+}
+
+.numbers span{
+    color:rgba(14, 1, 1, 0.899);
+    font-weight: 100;
+}
+/* fourth part */
+  .bio{
+    height:90px;
+    font-size: 14px;
+    position:relative;
+    top:65px;
+    right:380px;
+} 
+.bio span {
+    display:block;
+    font-size: 18px;
+
+}
+section{
+font-size: 14px;
+}
+
+/* fifth part */
+ .highlights{
+    height:130px;
+    display:flex;
+    justify-content: space-evenly;
+ }
+ .stories{
+    width:86px;
+    height:86px;
+    border:1px solid rgba(0, 0, 0, 0.274);
+    border-radius: 43px;
+    text-align: center;
+    color:black;
+    margin-top: 20px;
+    font-size: 15px;
+
+ }
+ .videos{
+    height:80px;
+    width:80px;
+    /* border:1px solid grey; */
+    border-radius: 40px;
+    margin-left:3px;
+    margin-top: 3px;
+    margin-bottom: 12px; 
+    background-image: url(building_pht.jpg);
+    background-size: cover;
+}
+
+ /* hero-section-first */
+ .hero-section{
+    height:1010px;
+    /* background-color: aqua; */
+    border-top:0.6px solid grey;
+    margin-top: 60px;
+ }
+ .select{
+    height:52px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    /* margin-top: 20px; */
+    font-size: 14px;
+ }
+ .select p{
+    color:rgba(14, 1, 1, 0.699);
+    margin-left: 60px;
+ }
+ .select i{
+    color:rgba(14, 1, 1, 0.699);
+    margin-right:10px;
+ }
+ .select :hover{
+    color:black;
+ }
+ /* hero-section 2nd part */
+
+ .mid-section{
+/* background-color: blue;  */
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+}
+ .posts{
+    height:305px;
+    width:33%;
+    /* border:2px solid black; */
+    background-size: cover;
+    margin-bottom: 3px;
+ }
+  /* footer */
+  .footers{
+    height:120px;
+    /* background-color: aqua; */
+    margin-top: 20px;
+    font-size:13px;
+    text-align: center;
+  }
+  
+  .links a{
+    margin-right: 25px;
+    color:gray;
+  }
+  .copyright {
+    color:gray;
+    margin-top: 15px;
+  }
+  .copyright select{
+    color:gray;
+    border: none;
+    margin-right: 15px;
+  }
+
+
+
+
+
+ 
