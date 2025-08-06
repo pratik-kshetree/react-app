@@ -7,7 +7,7 @@ export default function Instaclone() {
       
 
   <header>
-   <Link to="/info"> <button className="btn" style={{ backgroundColor: '#6fcf97', color: 'white',
+   <Link to="/info"><button className="btn" style={{ backgroundColor: '#6fcf97', color: 'white',
                       marginLeft:"10px" }}>Go back</button>  </Link>
 
     <div className="intro">
@@ -111,6 +111,7 @@ export default function Instaclone() {
       <option>Chinese</option>
       <option>Hindi</option>
       <option>Newari</option>
+      <option>German</option>
     </select>
     © 2024 Instagram from Meta
   </div>
